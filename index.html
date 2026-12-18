@@ -1,0 +1,566 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Mainak Maity's portfolio showcasing photography, graphic design, Java development and creative projects.">
+
+    <meta name="author" content="Mainak Maity">
+    <meta name="theme-color" content="#222222">
+
+    <title>Mainak Maity | Creative Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="header-content">
+            <a href="#home" class="logo">Mainak<span>.</span></a>
+
+            <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation"
+                aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#gallery" class="nav-link">Photography</a>
+                <a href="#design" class="nav-link">Graphics</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle"
+                aria-label="Switch color theme">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- ================= HOME SECTION ================= -->
+
+    <section id="home" class="home">
+
+        <div class="home-content">
+
+            <div class="home-text">
+                <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Mainak Maity</span></h1>
+
+                <h2>Developer | Photographer | Graphic Designer</h2>
+
+                <p>
+                    I love capturing beautiful moments, creating attractive
+                    designs and developing useful web applications.
+                    Explore my creative and technical work.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="#gallery" class="btn">My Photography</a>
+                    <a href="#design" class="btn btn-outline">My Designs</a>
+                    <a href="#projects" class="btn btn-outline">My Projects</a>
+                </div>
+            </div>
+
+            <div class="profile-card">
+                <img src="mainak.jpg" alt="Mainak Maity"
+                    class="profile-img">
+
+                <h2>Mainak Maity</h2>
+                <p>Developer | Photographer | Designer</p>
+
+                <div class="profile-links">
+                    <a href="https://mainakmaity01.github.io/portfolio/"
+                        target="_blank" rel="noopener noreferrer">
+                        Personal Profile
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section id="about" class="about section">
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+
+            <p>
+                Hello! I'm Mainak Maity. I am interested in technology,
+                photography and graphic design.
+            </p>
+
+            <p>
+                As a developer, I enjoy working with Java, Spring Boot,
+                MySQL and web technologies to build practical applications.
+            </p>
+
+            <p>
+                As a photographer and designer, I enjoy capturing moments
+                and creating visually appealing designs.
+            </p>
+
+            <p>
+                My goal is to combine creativity and technology to create
+                meaningful digital experiences.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PHOTOGRAPHY GALLERY ================= -->
+
+    <section id="gallery" class="gallery section">
+
+        <h2 class="section-title">My <span>Photography</span></h2>
+
+        <p class="section-description">
+            A collection of moments captured through my camera.
+        </p>
+
+        <!-- Gallery Filters -->
+
+        <div class="gallery-filters">
+
+            <button class="filter-btn active" data-filter="all">All</button>
+
+            <button class="filter-btn" data-filter="nature">Nature</button>
+
+            <button class="filter-btn" data-filter="people">People</button>
+
+            <button class="filter-btn" data-filter="travel">Travel</button>
+
+            <button class="filter-btn" data-filter="other">Other</button>
+
+        </div>
+
+        <!-- Gallery Images -->
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="photo 1.jpeg" alt="Nature photography"
+                    loading="lazy">
+                <div class="image-overlay">
+                    <h3>Nature Photography</h3>
+                    <button class="view-image" aria-label="View nature photo">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="people">
+                <img src="photo 2.jpeg" alt="People photography"
+                    loading="lazy">
+                <div class="image-overlay">
+                    <h3>People Photography</h3>
+                    <button class="view-image" aria-label="View people photo">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="photo 3.jpeg" alt="Travel photography"
+                    loading="lazy">
+                <div class="image-overlay">
+                    <h3>Travel Photography</h3>
+                    <button class="view-image" aria-label="View travel photo">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="photo 4.jpeg" alt="Outdoor photography"
+                    loading="lazy">
+                <div class="image-overlay">
+                    <h3>Outdoor Photography</h3>
+                    <button class="view-image" aria-label="View outdoor photo">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="other">
+                <img src="photo 5.jpeg" alt="Creative photography"
+                    loading="lazy">
+                <div class="image-overlay">
+                    <h3>Creative Photography</h3>
+                    <button class="view-image" aria-label="View creative photo">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="photo 6.jpeg" alt="Travel moments"
+                    loading="lazy">
+                <div class="image-overlay">
+                    <h3>Travel Moments</h3>
+                    <button class="view-image" aria-label="View travel moment">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GRAPHIC DESIGN ================= -->
+
+    <section id="design" class="design section">
+
+        <h2 class="section-title">Graphic <span>Design</span></h2>
+
+        <p class="section-description">
+            My creative designs, posters and visual artwork.
+        </p>
+
+        <div class="design-grid">
+
+            <div class="design-item">
+                <img src="photo 7.jpg" alt="Graphic design project"
+                    loading="lazy">
+
+                <div class="design-overlay">
+                    <h3>Poster Design</h3>
+                    <p>Creative visual design</p>
+                </div>
+            </div>
+
+            <div class="design-item">
+                <img src="photo 8.jpg" alt="Creative graphic artwork"
+                    loading="lazy">
+
+                <div class="design-overlay">
+                    <h3>Creative Artwork</h3>
+                    <p>Visual communication</p>
+                </div>
+            </div>
+
+            <div class="design-item">
+                <img src="photo 9.jpg" alt="Graphic design artwork"
+                    loading="lazy">
+
+                <div class="design-overlay">
+                    <h3>Graphic Design</h3>
+                    <p>Creative composition</p>
+                </div>
+            </div>
+
+            <div class="design-item">
+                <img src="photo 11.jpg" alt="Digital design"
+                    loading="lazy">
+
+                <div class="design-overlay">
+                    <h3>Digital Design</h3>
+                    <p>Modern creative design</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DEVELOPER PROJECTS ================= -->
+
+    <section id="projects" class="projects section">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <p class="section-description">
+            Some of my development projects and technical work.
+        </p>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-hotel"></i>
+                </div>
+
+                <h3>Hotel Booking Management System</h3>
+
+                <p>
+                    A full-stack hotel booking application with user
+                    registration, login and room booking functionality.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>MySQL</span>
+                    <span>JWT</span>
+                </div>
+
+                <a href="https://github.com/" target="_blank"
+                    rel="noopener noreferrer" class="project-link">
+                    View Project <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+
+                <h3>Student Management System</h3>
+
+                <p>
+                    A student management application to manage student
+                    records and perform CRUD operations.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>JPA</span>
+                    <span>MySQL</span>
+                </div>
+
+                <a href="https://github.com/" target="_blank"
+                    rel="noopener noreferrer" class="project-link">
+                    View Project <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-icon">
+                    <i class="fas fa-wallet"></i>
+                </div>
+
+                <h3>Expense Tracker</h3>
+
+                <p>
+                    An expense tracking application to record, manage
+                    and monitor daily expenses.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>H2 Database</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://github.com/" target="_blank"
+                    rel="noopener noreferrer" class="project-link">
+                    View Project <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= TEAM SECTION ================= -->
+
+    <section id="team" class="team section">
+
+        <h2 class="section-title">My <span>Team</span></h2>
+
+        <p class="section-description">
+            Creative people and collaborators.
+        </p>
+
+        <div class="team-grid">
+
+            <div class="team-card">
+                <img src="Ramit.jpg" alt="Ramit" loading="lazy">
+                <h3>Ramit</h3>
+                <p>Photographer</p>
+            </div>
+
+            <div class="team-card">
+                <img src="Suman.jpg" alt="Suman" loading="lazy">
+                <h3>Suman</h3>
+                <p>Designer</p>
+            </div>
+
+            <div class="team-card">
+                <img src="Soahm.jpg" alt="Soham" loading="lazy">
+                <h3>Soham</h3>
+                <p>Collaborator</p>
+            </div>
+
+            <div class="team-card">
+                <img src="Yogita.jpg" alt="Yogita" loading="lazy">
+                <h3>Yogita</h3>
+                <p>Creative Partner</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section id="contact" class="contact section">
+
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p class="section-description">
+            Have a project or collaboration in mind? Let's connect.
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Get In Touch</h3>
+
+                <p>
+                    Feel free to contact me for collaboration,
+                    photography, design or development opportunities.
+                </p>
+
+                <div class="contact-detail">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:mainakmaity01@gmail.com">
+                        mainakmaity01@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+917548915965">
+                        +91 7548915965
+                    </a>
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/" target="_blank"
+                        rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://linkedin.com/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a href="https://instagram.com/" target="_blank"
+                        rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Contact Form -->
+
+            <form id="contactForm" class="contact-form">
+
+                <input type="text" id="name" name="name"
+                    placeholder="Your Name" required>
+
+                <input type="email" id="email" name="email"
+                    placeholder="Your Email" required>
+
+                <input type="text" id="subject" name="subject"
+                    placeholder="Subject" required>
+
+                <textarea id="message" name="message"
+                    placeholder="Write your message..." rows="6"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message <i class="fas fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= IMAGE LIGHTBOX ================= -->
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+
+        <button class="lightbox-close" id="lightbox-close"
+            aria-label="Close image viewer">
+            &times;
+        </button>
+
+        <button class="lightbox-prev" id="lightbox-prev"
+            aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <img id="lightbox-img" src="" alt="Expanded portfolio image">
+
+        <button class="lightbox-next" id="lightbox-next"
+            aria-label="Next image">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Mainak Maity. All Rights Reserved.
+        </p>
+
+        <p>Designed with <i class="fas fa-heart"></i> by Mainak</p>
+
+        <button id="back-to-top" onclick="scrollToTop()"
+            aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
